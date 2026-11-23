@@ -1,0 +1,7 @@
+Seq 1,Seq 2,Linker,Person,Single concentration (nM),homodimer concentration? (nM),Single Seq 1 structure forms?,Single Seq 2 structure forms?,single free energy (kcal/mol)
+MS2,LambdaN,5 - poly C,klaire,240,380,Y,Y,-10.8
+MS2,LambdaN,15 -polyC,klaire,936,32,NO,Y,-10.97
+MS2,TAT,5 - poly C,klaire,235,382,Y,Y,-20.25
+MS2,TAT,15 -polyC,klaire,932,24,NO,Y,-20.42
+LambdaN,TAT,5 - poly C,klaire,994,NA,Y,Y,-26.89
+LambdaN,TAT,15 -polyC,klaire,994,NA,Y,Y,-26.89
